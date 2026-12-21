@@ -1,0 +1,9 @@
+[package]
+name = "tenko-workspace-sdk"
+version = "0.20.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+serde_json = "1"
+wit-bindgen = "=0.51.0"

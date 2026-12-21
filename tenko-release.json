@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.workspace.dashboard",
+  "tag": "v0.20.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8593,
+      "sha256": "10265c921c42ade32e48c363b65d0829143f76aeb90dfe6fc1a946d70fc210f7"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 218,
+      "sha256": "ea4a73cddf820909a91d8a79acbed53a850582dbca963924728a5fe1163e3665"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2246,
+      "sha256": "c783c3e40273ecfa340c0f7dfb731e71b466d355dae3ade8de3eb91996b5d493"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 3513,
+      "sha256": "1fd77aa471c031da35f8f1e1acfbd6da0df4feedf0f484f9accc76a89c607915"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 148,
+      "sha256": "826907f57dd6c29fa371e7ba34f990144c40568654262017c31a80bc195cd703"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 41864,
+      "sha256": "75a1e66de8ef3650f079fdb1c3e4d0383c5d82f305571fc164d5495ec8c4e195"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 5159,
+      "sha256": "14fb93b7b28d782756f4f0e8d4933846c549ee7208d1619be53cbaec41227904"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "4ceb5dd6b78548c1f27c885623944bb99729d11371d08542e67123ad42b18ebb.json",
+      "bytes": 64498,
+      "sha256": "4ceb5dd6b78548c1f27c885623944bb99729d11371d08542e67123ad42b18ebb"
+    },
+    {
+      "path": "tenko.workspace.dashboard-0.20.0.tar.gz",
+      "bytes": 91724,
+      "sha256": "b4b8c9a69b6ac2e12b589c9adb396cfe666fe4adb02de645842953d3aa25a3af"
+    }
+  ]
+}

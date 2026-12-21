@@ -1,0 +1,14 @@
+[package]
+name = "tenko-workspace-dashboard"
+version = "0.20.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "tenko_plugin"
+crate-type = ["cdylib"]
+
+[dependencies]
+tenko-workspace-sdk = { path = "sdk" }
+
+[workspace]

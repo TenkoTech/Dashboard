@@ -1,0 +1,141 @@
+{
+  "id": "tenko.workspace.dashboard",
+  "name": "Dashboard",
+  "version": "0.20.0",
+  "description": "Arrange dashboard controls, starter widgets and layout choices.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "workspace": {
+      "widget": "view",
+      "surface": "dashboard",
+      "sources": [
+        "tasks",
+        "metadata",
+        "index",
+        "documents"
+      ]
+    },
+    "widgets": [
+      {
+        "id": "view",
+        "label": "Dashboard",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ],
+        "size": {
+          "width": 670,
+          "height": 500
+        }
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "editor-view",
+          "type": "select",
+          "label": "Dashboard editor",
+          "description": "Standard is Tenko's own dashboard editor. Focused puts the toolbox above the widgets, lists it by name without descriptions and hides the hint. A personal copy can reorder the toolbar and parts and choose the toolbox grouping, descriptions and density.",
+          "default": "standard",
+          "options": [
+            {
+              "value": "standard",
+              "label": "Standard"
+            },
+            {
+              "value": "focused",
+              "label": "Focused"
+            }
+          ]
+        },
+        {
+          "id": "arrangement",
+          "type": "select",
+          "label": "Arrange existing widgets",
+          "default": "balanced",
+          "options": [
+            {
+              "value": "balanced",
+              "label": "Balanced"
+            },
+            {
+              "value": "lead-left",
+              "label": "Main widget on the left"
+            },
+            {
+              "value": "lead-top",
+              "label": "Main widget at the top"
+            }
+          ]
+        },
+        {
+          "id": "arrange-split",
+          "type": "number",
+          "label": "Main widget size (%)",
+          "default": 65,
+          "min": 25,
+          "max": 75,
+          "integer": true,
+          "step": 1
+        },
+        {
+          "id": "starter",
+          "type": "select",
+          "label": "Starter for an empty dashboard",
+          "default": "focus",
+          "options": [
+            {
+              "value": "focus",
+              "label": "Note and clock"
+            },
+            {
+              "value": "compare",
+              "label": "Two notes"
+            },
+            {
+              "value": "planning",
+              "label": "Large note, clock and second note"
+            },
+            {
+              "value": "stack",
+              "label": "Clock above note"
+            }
+          ]
+        },
+        {
+          "id": "starter-split",
+          "type": "number",
+          "label": "Main note size (%)",
+          "default": 65,
+          "min": 25,
+          "max": 75,
+          "integer": true,
+          "step": 1
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "dashboard",
+      "description": "Open a dashboard, add widgets or arrange a dashboard layout.",
+      "keywords": [
+        "dashboard",
+        "dashboard layout",
+        "dashboard widgets",
+        "starter layout",
+        "dashboard panels"
+      ],
+      "domains": [
+        "tasks",
+        "vault",
+        "documents",
+        "navigation"
+      ]
+    }
+  }
+}
