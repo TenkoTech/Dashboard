@@ -1,9 +1,26 @@
 {
   "id": "tenko.workspace.dashboard",
   "name": "Dashboard",
-  "version": "0.20.0",
+  "version": "0.20.1",
   "description": "Arrange dashboard controls, starter widgets and layout choices.",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "view.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault"
+    ],
+    "optional": [
+      "tasks",
+      "metadata",
+      "index",
+      "document"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},
